@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-score,ROC-AUC,PR-AUC,Brier Score,Training Time (s),Inference Time (s)
+Logistic Regression,0.8604,0.4113,0.4471,0.4284,0.7611,0.3939,0.1813,0.08,0.02
+CatBoost,0.8723,0.4507,0.4187,0.4341,0.7572,0.3879,0.1167,18.32,0.04
+TabPFN 3.5-Fast,0.8801,0.488,0.4981,0.493,0.797,0.456,0.0804,0.23,23.22

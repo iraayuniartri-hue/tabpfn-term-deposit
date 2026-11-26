@@ -1,0 +1,3 @@
+Model A,Model B,F1 Model A,F1 Model B,Observed F1 Difference,Bootstrap Mean Difference,Bootstrap SD Difference,CI Level,CI Lower,CI Upper,Bootstrap Proportion Difference <= 0,Bootstrap Proportion Difference >= 0,Bootstrap Iterations,Interpretation
+TabPFN_3.5_Fast,LogisticRegression_balanced,0.4929840972871843,0.42844202898550726,0.06454206830167702,0.064666443456246,0.009816548953239712,0.95,0.04571881806454518,0.08423779003017888,0.0,1.0,10000,CI berada di atas 0; mendukung F1 Model A lebih tinggi.
+TabPFN_3.5_Fast,CatBoost_Balanced,0.4929840972871843,0.43410093091621754,0.058883166370966744,0.0587561211932707,0.00962588412443293,0.95,0.04012058630397048,0.07782041928470126,0.0,1.0,10000,CI berada di atas 0; mendukung F1 Model A lebih tinggi.

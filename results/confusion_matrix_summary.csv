@@ -1,0 +1,4 @@
+Model,TN,FP,FN,TP
+LogisticRegression_balanced,7308,677,585,473
+CatBoost_Balanced,7445,540,615,443
+TabPFN_3.5_Fast,7432,553,531,527

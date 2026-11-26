@@ -1,0 +1,2 @@
+Model,Training samples,Testing samples,Features,Accuracy,Precision,Recall,F1-score,ROC-AUC,PR-AUC,Brier Score,Training Time (s),Inference Time (s)
+TabPFN_3.5_Fast_technical_test,500,200,15,0.87,0.2,0.043478260869565216,0.07142857142857142,0.7654139032178826,0.2684924807186988,0.09996900707483292,56.07362189999549,0.7883704999985639
